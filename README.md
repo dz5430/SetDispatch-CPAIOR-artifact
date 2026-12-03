@@ -27,10 +27,10 @@ The reference environment uses Python 3.12. From the repository root:
 python -m pip install -r requirements.txt
 ```
 
-Download [the v0.1 artifacts](https://github.com/dz5430/SetDispatch-CPAIOR-artifact/releases/download/v0.1/SetDispatch-CPAIOR-v0.1-artifacts.zip) to the repository root, then run:
+Download [the v0.2 artifacts](https://github.com/dz5430/SetDispatch-CPAIOR-artifact/releases/download/v0.2/SetDispatchC-v0.2-artifacts.zip) to the repository root, then run:
 
 ```bash
-python scripts/install_artifacts.py SetDispatch-CPAIOR-v0.1-artifacts.zip
+python scripts/install_artifacts.py SetDispatchC-v0.2-artifacts.zip
 ```
 
 The installer checks the archive and its members against SHA-256 fingerprints, then verifies the benchmark inputs and their pairing across cost structures.
