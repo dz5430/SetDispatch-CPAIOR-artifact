@@ -4,7 +4,18 @@
 
 The evaluation populations contain 1,200 cases per job count and cost structure at 80, 100, 120, 200 and 300 jobs. Quality is the mean of the per-instance percentage differences from each instance’s 12-hour MIP incumbent. Of 12,000 references, 11,792 carry optimality proofs. A method may improve on any of the other 208 incumbents.
 
-The replay uses CPU inference, seed 42 and the supplied checkpoints. The six methods comprise the construction heuristic, two expert-only policies, DAgger, DAgger with local improvement (DA+LI), and 100 iterations of iterated greedy. The evaluator checks assignment and start-time feasibility, machine capacity and objective values. Five methods must reproduce the frozen integer cost exactly. DA+LI uses a two-second wall-clock limit, so hardware and load can change its final feasible cost.
+The replay uses CPU inference, seed 42 and the supplied checkpoints. The main paper compares three SetDispatchC variants with two heuristics. The supplement adds a matched-training control. The evaluator and archived CSVs use the identifiers below.
+
+| Paper label | Archive identifier | Method |
+| --- | --- | --- |
+| INS | `H` | Best of four insertion constructions |
+| Base | `Baseline` | SetDispatchC trained on reference examples |
+| DA | `DAgger` | SetDispatchC trained on reference and residual examples |
+| DA+LI | `DAgger+LI` | Local improvement starting from the DA schedule |
+| IG100 | `IG100` | Iterated greedy with 100 destroy–reconstruct–descent cycles |
+| Matched Base | `Matched Baseline` | Reference examples repeated to match DA’s example and minibatch counts per epoch for each machine count |
+
+The evaluator checks assignment and start-time feasibility, machine capacity and objective values. Five methods must reproduce the frozen integer cost exactly. DA+LI uses a two-second wall-clock limit, so hardware and load can change its final feasible cost.
 
 ## Sample selection
 

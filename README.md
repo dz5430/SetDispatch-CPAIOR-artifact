@@ -1,8 +1,12 @@
-# SetDispatch-CPAIOR
+# SetDispatchC
 
 Code and data for *Learning to Dispatch and Outsource for Cost Minimization on Unrelated Parallel Machines*, by Daniel Zhu and Christos T. Maravelias.
 
-SetDispatch learns when to assign a job to a machine and when to outsource it. The benchmark contains 6,000 physical instances evaluated under both machine-rate and Sadykov–Wolsey-inspired costs. Jobs have release times, hard deadlines and machine-dependent processing times and assignment costs.
+SetDispatchC is an imitation-learning framework for minimizing processing and outsourcing costs on unrelated parallel machines. At each decision it can dispatch a job to a machine, outsource a job, or wait. It extends SetDispatch, the earlier total-tardiness framework, with scorers for outsourcing and waiting and with features for processing costs and savings.
+
+The paper evaluates three SetDispatchC variants. **Base** learns from optimal reference schedules. **DA** uses dataset aggregation and learns from both reference examples and optimal solutions to residual problems at states reached by Base. Both policies construct feasible schedules without calling a solver. **DA+LI** applies up to two seconds of local improvement to the schedule constructed by DA.
+
+The benchmark contains 6,000 physical instances evaluated under both machine-rate and Sadykov–Wolsey-inspired costs. Jobs have release times, hard deadlines and machine-dependent processing times and assignment costs.
 
 ## Contents
 
