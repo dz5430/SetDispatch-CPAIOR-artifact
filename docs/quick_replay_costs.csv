@@ -1,0 +1,121 @@
+regime,instance_id,jobs,machines,method,frozen_cost,replayed_cost,exact
+old,A2_m2_n80_loose_zero_r000,80,2,H,1473,1473,True
+old,A2_m2_n80_loose_zero_r000,80,2,Baseline,1475,1475,True
+old,A2_m2_n80_loose_zero_r000,80,2,Matched Baseline,1467,1467,True
+old,A2_m2_n80_loose_zero_r000,80,2,DAgger,1466,1466,True
+old,A2_m2_n80_loose_zero_r000,80,2,DAgger+LI,1461,1461,True
+old,A2_m2_n80_loose_zero_r000,80,2,IG100,1458,1458,True
+new,SWI1_A2_m2_n80_loose_zero_r000,80,2,H,501,501,True
+new,SWI1_A2_m2_n80_loose_zero_r000,80,2,Baseline,499,499,True
+new,SWI1_A2_m2_n80_loose_zero_r000,80,2,Matched Baseline,499,499,True
+new,SWI1_A2_m2_n80_loose_zero_r000,80,2,DAgger,503,503,True
+new,SWI1_A2_m2_n80_loose_zero_r000,80,2,DAgger+LI,495,495,True
+new,SWI1_A2_m2_n80_loose_zero_r000,80,2,IG100,495,495,True
+old,A2ind_m3_n80_tight_perturbed_r105032,80,3,H,2235,2235,True
+old,A2ind_m3_n80_tight_perturbed_r105032,80,3,Baseline,2201,2201,True
+old,A2ind_m3_n80_tight_perturbed_r105032,80,3,Matched Baseline,2242,2242,True
+old,A2ind_m3_n80_tight_perturbed_r105032,80,3,DAgger,2197,2197,True
+old,A2ind_m3_n80_tight_perturbed_r105032,80,3,DAgger+LI,2179,2179,True
+old,A2ind_m3_n80_tight_perturbed_r105032,80,3,IG100,2175,2175,True
+new,SWI1_A2ind_m3_n80_tight_perturbed_r105032,80,3,H,724,724,True
+new,SWI1_A2ind_m3_n80_tight_perturbed_r105032,80,3,Baseline,717,717,True
+new,SWI1_A2ind_m3_n80_tight_perturbed_r105032,80,3,Matched Baseline,718,718,True
+new,SWI1_A2ind_m3_n80_tight_perturbed_r105032,80,3,DAgger,705,705,True
+new,SWI1_A2ind_m3_n80_tight_perturbed_r105032,80,3,DAgger+LI,703,703,True
+new,SWI1_A2ind_m3_n80_tight_perturbed_r105032,80,3,IG100,702,702,True
+old,A2_m2_n100_loose_zero_r000,100,2,H,1927,1927,True
+old,A2_m2_n100_loose_zero_r000,100,2,Baseline,1914,1914,True
+old,A2_m2_n100_loose_zero_r000,100,2,Matched Baseline,1948,1948,True
+old,A2_m2_n100_loose_zero_r000,100,2,DAgger,1905,1905,True
+old,A2_m2_n100_loose_zero_r000,100,2,DAgger+LI,1905,1905,True
+old,A2_m2_n100_loose_zero_r000,100,2,IG100,1908,1908,True
+new,SWI1_A2_m2_n100_loose_zero_r000,100,2,H,618,618,True
+new,SWI1_A2_m2_n100_loose_zero_r000,100,2,Baseline,607,607,True
+new,SWI1_A2_m2_n100_loose_zero_r000,100,2,Matched Baseline,610,610,True
+new,SWI1_A2_m2_n100_loose_zero_r000,100,2,DAgger,607,607,True
+new,SWI1_A2_m2_n100_loose_zero_r000,100,2,DAgger+LI,605,605,True
+new,SWI1_A2_m2_n100_loose_zero_r000,100,2,IG100,603,603,True
+old,A2ind_m4_n100_mid_perturbed_r107049,100,4,H,2513,2513,True
+old,A2ind_m4_n100_mid_perturbed_r107049,100,4,Baseline,2477,2477,True
+old,A2ind_m4_n100_mid_perturbed_r107049,100,4,Matched Baseline,2480,2480,True
+old,A2ind_m4_n100_mid_perturbed_r107049,100,4,DAgger,2395,2395,True
+old,A2ind_m4_n100_mid_perturbed_r107049,100,4,DAgger+LI,2376,2376,True
+old,A2ind_m4_n100_mid_perturbed_r107049,100,4,IG100,2434,2434,True
+new,SWI1_A2ind_m4_n100_mid_perturbed_r107049,100,4,H,785,785,True
+new,SWI1_A2ind_m4_n100_mid_perturbed_r107049,100,4,Baseline,755,755,True
+new,SWI1_A2ind_m4_n100_mid_perturbed_r107049,100,4,Matched Baseline,764,764,True
+new,SWI1_A2ind_m4_n100_mid_perturbed_r107049,100,4,DAgger,751,751,True
+new,SWI1_A2ind_m4_n100_mid_perturbed_r107049,100,4,DAgger+LI,741,741,True
+new,SWI1_A2ind_m4_n100_mid_perturbed_r107049,100,4,IG100,754,754,True
+old,A2_m2_n120_loose_zero_r000,120,2,H,2267,2267,True
+old,A2_m2_n120_loose_zero_r000,120,2,Baseline,2245,2245,True
+old,A2_m2_n120_loose_zero_r000,120,2,Matched Baseline,2289,2289,True
+old,A2_m2_n120_loose_zero_r000,120,2,DAgger,2242,2242,True
+old,A2_m2_n120_loose_zero_r000,120,2,DAgger+LI,2235,2235,True
+old,A2_m2_n120_loose_zero_r000,120,2,IG100,2244,2244,True
+new,SWI1_A2_m2_n120_loose_zero_r000,120,2,H,741,741,True
+new,SWI1_A2_m2_n120_loose_zero_r000,120,2,Baseline,741,741,True
+new,SWI1_A2_m2_n120_loose_zero_r000,120,2,Matched Baseline,741,741,True
+new,SWI1_A2_m2_n120_loose_zero_r000,120,2,DAgger,741,741,True
+new,SWI1_A2_m2_n120_loose_zero_r000,120,2,DAgger+LI,741,741,True
+new,SWI1_A2_m2_n120_loose_zero_r000,120,2,IG100,741,741,True
+old,A2_m5_n120_tight_zero_r022,120,5,H,3074,3074,True
+old,A2_m5_n120_tight_zero_r022,120,5,Baseline,2934,2934,True
+old,A2_m5_n120_tight_zero_r022,120,5,Matched Baseline,3015,3015,True
+old,A2_m5_n120_tight_zero_r022,120,5,DAgger,2926,2926,True
+old,A2_m5_n120_tight_zero_r022,120,5,DAgger+LI,2898,2898,True
+old,A2_m5_n120_tight_zero_r022,120,5,IG100,2898,2898,True
+new,SWI1_A2_m5_n120_tight_zero_r022,120,5,H,969,969,True
+new,SWI1_A2_m5_n120_tight_zero_r022,120,5,Baseline,948,948,True
+new,SWI1_A2_m5_n120_tight_zero_r022,120,5,Matched Baseline,958,958,True
+new,SWI1_A2_m5_n120_tight_zero_r022,120,5,DAgger,956,956,True
+new,SWI1_A2_m5_n120_tight_zero_r022,120,5,DAgger+LI,944,944,True
+new,SWI1_A2_m5_n120_tight_zero_r022,120,5,IG100,929,929,True
+old,A2_m2_n200_loose_zero_r000,200,2,H,3605,3605,True
+old,A2_m2_n200_loose_zero_r000,200,2,Baseline,3560,3560,True
+old,A2_m2_n200_loose_zero_r000,200,2,Matched Baseline,3568,3568,True
+old,A2_m2_n200_loose_zero_r000,200,2,DAgger,3546,3546,True
+old,A2_m2_n200_loose_zero_r000,200,2,DAgger+LI,3539,3539,True
+old,A2_m2_n200_loose_zero_r000,200,2,IG100,3547,3547,True
+new,SWI1_A2_m2_n200_loose_zero_r000,200,2,H,1222,1222,True
+new,SWI1_A2_m2_n200_loose_zero_r000,200,2,Baseline,1205,1205,True
+new,SWI1_A2_m2_n200_loose_zero_r000,200,2,Matched Baseline,1205,1205,True
+new,SWI1_A2_m2_n200_loose_zero_r000,200,2,DAgger,1205,1205,True
+new,SWI1_A2_m2_n200_loose_zero_r000,200,2,DAgger+LI,1205,1205,True
+new,SWI1_A2_m2_n200_loose_zero_r000,200,2,IG100,1208,1208,True
+old,A2_m3_n200_mid_zero_r027,200,3,H,4628,4628,True
+old,A2_m3_n200_mid_zero_r027,200,3,Baseline,4401,4401,True
+old,A2_m3_n200_mid_zero_r027,200,3,Matched Baseline,4393,4393,True
+old,A2_m3_n200_mid_zero_r027,200,3,DAgger,4414,4414,True
+old,A2_m3_n200_mid_zero_r027,200,3,DAgger+LI,4370,4370,True
+old,A2_m3_n200_mid_zero_r027,200,3,IG100,4447,4447,True
+new,SWI1_A2_m3_n200_mid_zero_r027,200,3,H,1640,1640,True
+new,SWI1_A2_m3_n200_mid_zero_r027,200,3,Baseline,1484,1484,True
+new,SWI1_A2_m3_n200_mid_zero_r027,200,3,Matched Baseline,1501,1501,True
+new,SWI1_A2_m3_n200_mid_zero_r027,200,3,DAgger,1482,1482,True
+new,SWI1_A2_m3_n200_mid_zero_r027,200,3,DAgger+LI,1470,1470,True
+new,SWI1_A2_m3_n200_mid_zero_r027,200,3,IG100,1493,1493,True
+old,A2_m2_n300_loose_zero_r000,300,2,H,5690,5690,True
+old,A2_m2_n300_loose_zero_r000,300,2,Baseline,5658,5658,True
+old,A2_m2_n300_loose_zero_r000,300,2,Matched Baseline,5726,5726,True
+old,A2_m2_n300_loose_zero_r000,300,2,DAgger,5618,5618,True
+old,A2_m2_n300_loose_zero_r000,300,2,DAgger+LI,5610,5610,True
+old,A2_m2_n300_loose_zero_r000,300,2,IG100,5619,5619,True
+new,SWI1_A2_m2_n300_loose_zero_r000,300,2,H,1826,1826,True
+new,SWI1_A2_m2_n300_loose_zero_r000,300,2,Baseline,1826,1826,True
+new,SWI1_A2_m2_n300_loose_zero_r000,300,2,Matched Baseline,1826,1826,True
+new,SWI1_A2_m2_n300_loose_zero_r000,300,2,DAgger,1826,1826,True
+new,SWI1_A2_m2_n300_loose_zero_r000,300,2,DAgger+LI,1826,1826,True
+new,SWI1_A2_m2_n300_loose_zero_r000,300,2,IG100,1826,1826,True
+old,A2ind_m5_n300_tight_perturbed_r111007,300,5,H,8377,8377,True
+old,A2ind_m5_n300_tight_perturbed_r111007,300,5,Baseline,8402,8402,True
+old,A2ind_m5_n300_tight_perturbed_r111007,300,5,Matched Baseline,8435,8435,True
+old,A2ind_m5_n300_tight_perturbed_r111007,300,5,DAgger,8335,8335,True
+old,A2ind_m5_n300_tight_perturbed_r111007,300,5,DAgger+LI,8299,8299,True
+old,A2ind_m5_n300_tight_perturbed_r111007,300,5,IG100,8278,8278,True
+new,SWI1_A2ind_m5_n300_tight_perturbed_r111007,300,5,H,2582,2582,True
+new,SWI1_A2ind_m5_n300_tight_perturbed_r111007,300,5,Baseline,2497,2497,True
+new,SWI1_A2ind_m5_n300_tight_perturbed_r111007,300,5,Matched Baseline,2484,2484,True
+new,SWI1_A2ind_m5_n300_tight_perturbed_r111007,300,5,DAgger,2458,2458,True
+new,SWI1_A2ind_m5_n300_tight_perturbed_r111007,300,5,DAgger+LI,2453,2453,True
+new,SWI1_A2ind_m5_n300_tight_perturbed_r111007,300,5,IG100,2482,2482,True

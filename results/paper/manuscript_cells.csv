@@ -1,0 +1,340 @@
+section,measure,printed,recomputed,match
+Quality,old n=80 column 1,3.69,3.6880496341468474,True
+Quality,old n=80 column 2,2.11,2.1141099620929444,True
+Quality,old n=80 column 3,1.29,1.2894761903517526,True
+Quality,old n=80 column 4,0.75,0.753761443854188,True
+Quality,old n=80 column 5,0.70,0.69759474048114,True
+Quality,old n=100 column 1,3.41,3.405202614072493,True
+Quality,old n=100 column 2,1.98,1.9783448840094566,True
+Quality,old n=100 column 3,1.26,1.2580176878314178,True
+Quality,old n=100 column 4,0.68,0.6816360354348538,True
+Quality,old n=100 column 5,0.77,0.7658146930491104,True
+Quality,old n=120 column 1,3.81,3.806385839744696,True
+Quality,old n=120 column 2,2.09,2.0936906376783027,True
+Quality,old n=120 column 3,1.25,1.2451022305750805,True
+Quality,old n=120 column 4,0.67,0.6729052748127978,True
+Quality,old n=120 column 5,0.97,0.965412247158409,True
+Quality,old n=200 column 1,4.15,4.145453374248402,True
+Quality,old n=200 column 2,2.18,2.1813874839681135,True
+Quality,old n=200 column 3,1.13,1.1316320159468518,True
+Quality,old n=200 column 4,0.62,0.6213630940498309,True
+Quality,old n=200 column 5,1.39,1.3903156400445709,True
+Quality,old n=300 column 1,4.65,4.649454187218962,True
+Quality,old n=300 column 2,2.44,2.436412777654255,True
+Quality,old n=300 column 3,1.13,1.1286063958091672,True
+Quality,old n=300 column 4,0.67,0.6655931921275123,True
+Quality,old n=300 column 5,1.86,1.8644714561666649,True
+Quality,old m=2 column 1,3.22,3.2166906706611336,True
+Quality,old m=2 column 2,1.73,1.732555486582127,True
+Quality,old m=2 column 3,0.86,0.8624961798451827,True
+Quality,old m=2 column 4,0.32,0.32260704891942443,True
+Quality,old m=2 column 5,0.69,0.6857965078086946,True
+Quality,old m=3 column 1,3.96,3.960573894651078,True
+Quality,old m=3 column 2,1.59,1.5903116289076684,True
+Quality,old m=3 column 3,1.13,1.1270196551667373,True
+Quality,old m=3 column 4,0.62,0.6219527813099851,True
+Quality,old m=3 column 5,1.20,1.197382036056198,True
+Quality,old m=4 column 1,4.58,4.580523818948115,True
+Quality,old m=4 column 2,2.61,2.609454218896982,True
+Quality,old m=4 column 3,1.42,1.4245681265731236,True
+Quality,old m=4 column 4,0.90,0.9017335437506734,True
+Quality,old m=4 column 5,1.65,1.649558576203904,True
+Quality,old m=5 column 1,4.00,3.9978481352847988,True
+Quality,old m=5 column 2,2.71,2.710835261935684,True
+Quality,old m=5 column 3,1.43,1.4281836548263747,True
+Quality,old m=5 column 4,0.87,0.8699138582432643,True
+Quality,old m=5 column 5,1.01,1.0141499014511224,True
+Quality,new n=80 column 1,5.31,5.305424843468506,True
+Quality,new n=80 column 2,2.95,2.9492713842431004,True
+Quality,new n=80 column 3,1.74,1.737615401514967,True
+Quality,new n=80 column 4,1.05,1.0462882354592367,True
+Quality,new n=80 column 5,0.97,0.9681903316373907,True
+Quality,new n=100 column 1,5.06,5.064258569508955,True
+Quality,new n=100 column 2,2.76,2.7620832297381086,True
+Quality,new n=100 column 3,1.56,1.5631590955523613,True
+Quality,new n=100 column 4,0.90,0.8986567091172915,True
+Quality,new n=100 column 5,1.04,1.0357254342270195,True
+Quality,new n=120 column 1,5.31,5.3139993079908985,True
+Quality,new n=120 column 2,2.76,2.761210077157696,True
+Quality,new n=120 column 3,1.52,1.5167062761863197,True
+Quality,new n=120 column 4,0.88,0.8783942160230682,True
+Quality,new n=120 column 5,1.23,1.2312524450543263,True
+Quality,new n=200 column 1,5.53,5.53463783410596,True
+Quality,new n=200 column 2,2.51,2.5105210232195057,True
+Quality,new n=200 column 3,1.40,1.4046882236638865,True
+Quality,new n=200 column 4,0.81,0.8146226761958015,True
+Quality,new n=200 column 5,1.55,1.5487351804488048,True
+Quality,new n=300 column 1,6.13,6.126133101584925,True
+Quality,new n=300 column 2,2.69,2.68740809474946,True
+Quality,new n=300 column 3,1.42,1.417558436689415,True
+Quality,new n=300 column 4,0.85,0.8457769947895944,True
+Quality,new n=300 column 5,1.89,1.8923914459341442,True
+Quality,new m=2 column 1,4.37,4.370456029374869,True
+Quality,new m=2 column 2,1.10,1.0955195108294147,True
+Quality,new m=2 column 3,0.82,0.824152737940776,True
+Quality,new m=2 column 4,0.37,0.3684613767580115,True
+Quality,new m=2 column 5,0.83,0.8301799075781745,True
+Quality,new m=3 column 1,5.96,5.955437987563331,True
+Quality,new m=3 column 2,2.31,2.306685814767733,True
+Quality,new m=3 column 3,1.33,1.331721816244159,True
+Quality,new m=3 column 4,0.71,0.7050673453900672,True
+Quality,new m=3 column 5,1.36,1.3557262658772942,True
+Quality,new m=4 column 1,6.00,6.00256833102094,True
+Quality,new m=4 column 2,3.41,3.41279554528524,True
+Quality,new m=4 column 3,1.85,1.8518594308082408,True
+Quality,new m=4 column 4,1.17,1.1706287602557455,True
+Quality,new m=4 column 5,1.66,1.6579229270152722,True
+Quality,new m=5 column 1,5.55,5.5471005773682425,True
+Quality,new m=5 column 2,4.12,4.121394176403906,True
+Quality,new m=5 column 3,2.10,2.104047961892386,True
+Quality,new m=5 column 4,1.34,1.3428335828641675,True
+Quality,new m=5 column 5,1.50,1.4972067693706073,True
+Cost decomposition,old Baseline to DAgger column 1,0.950,0.95022224497776,True
+Cost decomposition,old Baseline to DAgger column 2,0.862,0.8622123576481538,True
+Cost decomposition,old Baseline to DAgger column 3,0.088,0.088009887329606,True
+Cost decomposition,old Baseline to DAgger column 4,90.7,90.73796811274758,True
+Cost decomposition,old DAgger to DAgger+LI column 1,0.532,0.5315150960470183,True
+Cost decomposition,old DAgger to DAgger+LI column 2,0.394,0.3937547232151226,True
+Cost decomposition,old DAgger to DAgger+LI column 3,0.138,0.1377603728318956,True
+Cost decomposition,old DAgger to DAgger+LI column 4,74.1,74.08156911131096,True
+Cost decomposition,old IG100 to DAgger+LI column 1,0.458,0.4576699473241423,True
+Cost decomposition,old IG100 to DAgger+LI column 2,0.346,0.3463537386745509,True
+Cost decomposition,old IG100 to DAgger+LI column 3,0.111,0.1113162086495913,True
+Cost decomposition,old IG100 to DAgger+LI column 4,75.7,75.6776232959093,True
+Cost decomposition,new Baseline to DAgger column 1,1.206,1.2061532751001829,True
+Cost decomposition,new Baseline to DAgger column 2,1.058,1.0575818395094143,True
+Cost decomposition,new Baseline to DAgger column 3,0.149,0.1485714355907686,True
+Cost decomposition,new Baseline to DAgger column 4,87.7,87.6822093296204,True
+Cost decomposition,new DAgger to DAgger+LI column 1,0.631,0.6311977204043918,True
+Cost decomposition,new DAgger to DAgger+LI column 2,0.462,0.4618435204968697,True
+Cost decomposition,new DAgger to DAgger+LI column 3,0.169,0.169354199907522,True
+Cost decomposition,new DAgger to DAgger+LI column 4,73.2,73.16938980720315,True
+Cost decomposition,new IG100 to DAgger+LI column 1,0.439,0.4385112011433384,True
+Cost decomposition,new IG100 to DAgger+LI column 2,0.586,0.5858390098346561,True
+Cost decomposition,new IG100 to DAgger+LI column 3,-0.147,-0.1473278086913177,True
+Cost decomposition,new IG100 to DAgger+LI column 4,133.6,133.597273754282,True
+Figure 3,Gurobi (six threads) n=60,2.095,2.0952383735886904,True
+Figure 3,Gurobi (six threads) n=80,3.147,3.1468007028258094,True
+Figure 3,Gurobi (six threads) n=100,12.709,12.708504400550737,True
+Figure 3,Gurobi (six threads) n=120,14.046,14.045607036559792,True
+Figure 3,Gurobi (six threads) n=200,108.983,108.98343070690585,True
+Figure 3,Gurobi (six threads) n=300,445.271,445.2711566359746,True
+Figure 3,IG100 n=60,0.5206,0.5205531126666377,True
+Figure 3,IG100 n=80,1.1111,1.1111104506248541,True
+Figure 3,IG100 n=100,2.0089,2.0089002053333616,True
+Figure 3,IG100 n=120,3.4878,3.4877984145416576,True
+Figure 3,IG100 n=200,14.6413,14.64125936529164,True
+Figure 3,IG100 n=300,58.5500,58.54995947454171,True
+Figure 3,DA+LI n=60,0.3026,0.3025757270833082,True
+Figure 3,DA+LI n=80,0.4584,0.4583671481249591,True
+Figure 3,DA+LI n=100,0.6699,0.6698795384166942,True
+Figure 3,DA+LI n=120,0.9087,0.9087089463333768,True
+Figure 3,DA+LI n=200,2.4375,2.4375025178749183,True
+Figure 3,DA+LI n=300,6.3755,6.3755280866667094,True
+Figure 3,DA n=60,0.2980,0.29836927695832094,False
+Figure 3,DA n=80,0.4500,0.4495359809583306,False
+Figure 3,DA n=100,0.6570,0.6570073019583637,True
+Figure 3,DA n=120,0.8840,0.8841798069583243,False
+Figure 3,DA n=200,2.3600,2.359953238041612,True
+Figure 3,DA n=300,6.0590,6.059286978916627,False
+Figure 3,INS n=60,0.0399,0.03987762804164652,True
+Figure 3,INS n=80,0.0821,0.08212661912493023,True
+Figure 3,INS n=100,0.1371,0.13713906791667793,True
+Figure 3,INS n=120,0.2160,0.216002252416691,True
+Figure 3,INS n=200,0.8719,0.87192584383331,True
+Figure 3,INS n=300,2.8403,2.8403075340833275,True
+Supplement timing,server n=60 column 1,0.04,0.03987762804164652,True
+Supplement timing,server n=60 column 2,0.30,0.29836927695832094,True
+Supplement timing,server n=60 column 3,0.30,0.3025757270833082,True
+Supplement timing,server n=60 column 4,0.52,0.5205531126666377,True
+Supplement timing,server n=60 column 5,0.86,0.8593606804976072,True
+Supplement timing,server n=60 column 6,0.77,0.7698596684290626,True
+Supplement timing,server n=60 column 7,0.49,0.4897915406703488,True
+Supplement timing,server n=80 column 1,0.08,0.08212661912493023,True
+Supplement timing,server n=80 column 2,0.45,0.4495359809583306,True
+Supplement timing,server n=80 column 3,0.46,0.4583671481249591,True
+Supplement timing,server n=80 column 4,1.11,1.1111104506248541,True
+Supplement timing,server n=80 column 5,0.78,0.780998502036991,True
+Supplement timing,server n=80 column 6,1.09,1.0855815070852814,True
+Supplement timing,server n=80 column 7,0.49,0.49108646886435087,True
+Supplement timing,server n=100 column 1,0.14,0.13713906791667793,True
+Supplement timing,server n=100 column 2,0.66,0.6570073019583637,True
+Supplement timing,server n=100 column 3,0.67,0.6698795384166942,True
+Supplement timing,server n=100 column 4,2.01,2.0089002053333616,True
+Supplement timing,server n=100 column 5,0.74,0.7376421813835002,True
+Supplement timing,server n=100 column 6,1.38,1.3767030831894937,True
+Supplement timing,server n=100 column 7,0.66,0.6649978048872129,True
+Supplement timing,server n=120 column 1,0.22,0.216002252416691,True
+Supplement timing,server n=120 column 2,0.88,0.8841798069583243,True
+Supplement timing,server n=120 column 3,0.91,0.9087089463333768,True
+Supplement timing,server n=120 column 4,3.49,3.4877984145416576,True
+Supplement timing,server n=120 column 5,0.67,0.6742225837189069,True
+Supplement timing,server n=120 column 6,1.95,1.9483269122134752,True
+Supplement timing,server n=120 column 7,0.86,0.8614316736057216,True
+Supplement timing,server n=200 column 1,0.87,0.87192584383331,True
+Supplement timing,server n=200 column 2,2.36,2.359953238041612,True
+Supplement timing,server n=200 column 3,2.44,2.4375025178749183,True
+Supplement timing,server n=200 column 4,14.6,14.64125936529164,True
+Supplement timing,server n=200 column 5,0.78,0.776231128539596,True
+Supplement timing,server n=200 column 6,2.77,2.771453325182924,True
+Supplement timing,server n=200 column 7,1.44,1.4411626892184957,True
+Supplement timing,server n=300 column 1,2.84,2.8403075340833275,True
+Supplement timing,server n=300 column 2,6.06,6.059286978916627,True
+Supplement timing,server n=300 column 3,6.38,6.3755280866667094,True
+Supplement timing,server n=300 column 4,58.6,58.54995947454171,False
+Supplement timing,server n=300 column 5,0.69,0.6906533602751036,True
+Supplement timing,server n=300 column 6,3.53,3.53364104054255,True
+Supplement timing,server n=300 column 7,1.83,1.8295856849620122,True
+Supplement timing,laptop n=60 column 1,0.08,0.07819379999970498,True
+Supplement timing,laptop n=60 column 2,0.43,0.425041816666635,True
+Supplement timing,laptop n=60 column 3,0.44,0.441269787499247,True
+Supplement timing,laptop n=60 column 4,1.16,1.1580421208330638,True
+Supplement timing,laptop n=60 column 5,0.86,0.8593606804976072,True
+Supplement timing,laptop n=60 column 6,0.91,0.9064724009251837,True
+Supplement timing,laptop n=60 column 7,0.49,0.4897915406703488,True
+Supplement timing,laptop n=80 column 1,0.16,0.160378204166894,True
+Supplement timing,laptop n=80 column 2,0.66,0.6643854583320111,True
+Supplement timing,laptop n=80 column 3,0.67,0.6675806500000666,True
+Supplement timing,laptop n=80 column 4,2.51,2.505496274999738,True
+Supplement timing,laptop n=80 column 5,0.78,0.7809985020369911,True
+Supplement timing,laptop n=80 column 6,1.37,1.3743193933994036,True
+Supplement timing,laptop n=80 column 7,0.49,0.49108646886435087,True
+Supplement timing,laptop n=100 column 1,0.28,0.27867487083252246,True
+Supplement timing,laptop n=100 column 2,0.99,0.9897013249992597,True
+Supplement timing,laptop n=100 column 3,1.01,1.014476033333267,True
+Supplement timing,laptop n=100 column 4,4.60,4.5963926749991515,True
+Supplement timing,laptop n=100 column 5,0.74,0.7376421813835002,True
+Supplement timing,laptop n=100 column 6,1.53,1.532053946092449,True
+Supplement timing,laptop n=100 column 7,0.66,0.6649978048872129,True
+Supplement timing,laptop n=120 column 1,0.45,0.44550717083317676,True
+Supplement timing,laptop n=120 column 2,1.26,1.2623615166670181,True
+Supplement timing,laptop n=120 column 3,1.33,1.3306119166657784,True
+Supplement timing,laptop n=120 column 4,7.89,7.887879837498683,True
+Supplement timing,laptop n=120 column 5,0.67,0.6742225837189069,True
+Supplement timing,laptop n=120 column 6,2.32,2.322207823723895,True
+Supplement timing,laptop n=120 column 7,0.86,0.8614316736057216,True
+Supplement timing,laptop n=200 column 1,1.82,1.817816870833364,True
+Supplement timing,laptop n=200 column 2,3.58,3.5770260541661023,True
+Supplement timing,laptop n=200 column 3,3.80,3.7990017999994357,True
+Supplement timing,laptop n=200 column 4,33.9,33.91084588333282,True
+Supplement timing,laptop n=200 column 5,0.78,0.776231128539596,True
+Supplement timing,laptop n=200 column 6,3.10,3.104937331618455,True
+Supplement timing,laptop n=200 column 7,1.44,1.4411626892184957,True
+Supplement open-source solvers,n=60 column 1,14.5,14.501795448087009,True
+Supplement open-source solvers,n=60 column 2,2,2.0,True
+Supplement open-source solvers,n=60 column 3,1,1.0,True
+Supplement open-source solvers,n=60 column 4,13.5,13.46868232550391,True
+Supplement open-source solvers,n=80 column 1,14.1,14.110571883481505,True
+Supplement open-source solvers,n=80 column 2,1,1.0,True
+Supplement open-source solvers,n=80 column 3,1,1.0,True
+Supplement open-source solvers,n=80 column 4,13.9,13.867945074517618,True
+Supplement open-source solvers,n=100 column 1,14.4,14.414018300211783,True
+Supplement open-source solvers,n=100 column 2,5,5.0,True
+Supplement open-source solvers,n=100 column 3,3,3.0,True
+Supplement open-source solvers,n=100 column 4,12.2,12.158917131879498,True
+Supplement open-source solvers,n=120 column 1,14.0,13.985493531012292,True
+Supplement open-source solvers,n=120 column 2,8,8.0,True
+Supplement open-source solvers,n=120 column 3,5,5.0,True
+Supplement open-source solvers,n=120 column 4,13.3,13.297894621598338,True
+Supplement open-source solvers,n=200 column 1,17.2,17.224707199660873,True
+Supplement open-source solvers,n=200 column 2,6,6.0,True
+Supplement open-source solvers,n=200 column 3,2,2.0,True
+Supplement open-source solvers,n=200 column 4,16.7,16.726498871497608,True
+Supplement Gurobi,1 threads n=60 column 1,0.07,0.06675567423231055,True
+Supplement Gurobi,1 threads n=60 column 2,48.3,48.27209145500401,True
+Supplement Gurobi,1 threads n=60 column 3,15,15.0,True
+Supplement Gurobi,1 threads n=60 column 4,6,6.0,True
+Supplement Gurobi,1 threads n=60 column 5,0.00,0.0,True
+Supplement Gurobi,1 threads n=60 column 6,15.9,15.910737211835558,True
+Supplement Gurobi,1 threads n=60 column 7,22,22.0,True
+Supplement Gurobi,1 threads n=60 column 8,22,22.0,True
+Supplement Gurobi,1 threads n=60 column 9,13,13.0,True
+Supplement Gurobi,1 threads n=80 column 1,0.75,0.7505745002713726,True
+Supplement Gurobi,1 threads n=80 column 2,53.7,53.72877743959061,True
+Supplement Gurobi,1 threads n=80 column 3,13,13.0,True
+Supplement Gurobi,1 threads n=80 column 4,3,3.0,True
+Supplement Gurobi,1 threads n=80 column 5,0.00,0.0,True
+Supplement Gurobi,1 threads n=80 column 6,15.1,15.064591548834708,True
+Supplement Gurobi,1 threads n=80 column 7,22,22.0,True
+Supplement Gurobi,1 threads n=80 column 8,20,20.0,True
+Supplement Gurobi,1 threads n=80 column 9,10,10.0,True
+Supplement Gurobi,1 threads n=100 column 1,1.31,1.3120769231685925,True
+Supplement Gurobi,1 threads n=100 column 2,58.3,58.31340539759876,True
+Supplement Gurobi,1 threads n=100 column 3,11,11.0,True
+Supplement Gurobi,1 threads n=100 column 4,3,3.0,True
+Supplement Gurobi,1 threads n=100 column 5,0.00,0.0,True
+Supplement Gurobi,1 threads n=100 column 6,6.7,6.679682519262241,True
+Supplement Gurobi,1 threads n=100 column 7,22,22.0,True
+Supplement Gurobi,1 threads n=100 column 8,22,22.0,True
+Supplement Gurobi,1 threads n=100 column 9,12,12.0,True
+Supplement Gurobi,1 threads n=120 column 1,35.20,35.19770733828579,True
+Supplement Gurobi,1 threads n=120 column 2,67.3,67.26930415812002,True
+Supplement Gurobi,1 threads n=120 column 3,11,11.0,True
+Supplement Gurobi,1 threads n=120 column 4,3,3.0,True
+Supplement Gurobi,1 threads n=120 column 5,0.00,0.0,True
+Supplement Gurobi,1 threads n=120 column 6,6.9,6.912300657666068,True
+Supplement Gurobi,1 threads n=120 column 7,23,23.0,True
+Supplement Gurobi,1 threads n=120 column 8,23,23.0,True
+Supplement Gurobi,1 threads n=120 column 9,11,11.0,True
+Supplement Gurobi,1 threads n=200 column 1,82.81,82.80704153657157,True
+Supplement Gurobi,1 threads n=200 column 2,82.8,82.74925548449134,False
+Supplement Gurobi,1 threads n=200 column 3,8,8.0,True
+Supplement Gurobi,1 threads n=200 column 4,1,1.0,True
+Supplement Gurobi,1 threads n=200 column 5,0.00,0.0,True
+Supplement Gurobi,1 threads n=200 column 6,7.2,7.192868613076738,True
+Supplement Gurobi,1 threads n=200 column 7,23,23.0,True
+Supplement Gurobi,1 threads n=200 column 8,23,23.0,True
+Supplement Gurobi,1 threads n=200 column 9,14,14.0,True
+Supplement Gurobi,6 threads n=60 column 1,0.12,0.11645962732919064,True
+Supplement Gurobi,6 threads n=60 column 2,56.9,56.85510932697182,True
+Supplement Gurobi,6 threads n=60 column 3,14,14.0,True
+Supplement Gurobi,6 threads n=60 column 4,7,7.0,True
+Supplement Gurobi,6 threads n=60 column 5,0.00,0.0,True
+Supplement Gurobi,6 threads n=60 column 6,15.1,15.087741928165512,True
+Supplement Gurobi,6 threads n=60 column 7,20,20.0,True
+Supplement Gurobi,6 threads n=60 column 8,20,20.0,True
+Supplement Gurobi,6 threads n=60 column 9,12,12.0,True
+Supplement Gurobi,6 threads n=80 column 1,0.67,0.6725972303309402,True
+Supplement Gurobi,6 threads n=80 column 2,54.5,54.47596565183875,True
+Supplement Gurobi,6 threads n=80 column 3,13,13.0,True
+Supplement Gurobi,6 threads n=80 column 4,2,2.0,True
+Supplement Gurobi,6 threads n=80 column 5,0.00,0.0,True
+Supplement Gurobi,6 threads n=80 column 6,7.8,7.792610133256044,True
+Supplement Gurobi,6 threads n=80 column 7,22,22.0,True
+Supplement Gurobi,6 threads n=80 column 8,20,20.0,True
+Supplement Gurobi,6 threads n=80 column 9,10,10.0,True
+Supplement Gurobi,6 threads n=100 column 1,32.71,32.70930183443029,True
+Supplement Gurobi,6 threads n=100 column 2,64.4,64.39855777778287,True
+Supplement Gurobi,6 threads n=100 column 3,10,10.0,True
+Supplement Gurobi,6 threads n=100 column 4,3,3.0,True
+Supplement Gurobi,6 threads n=100 column 5,0.00,0.0,True
+Supplement Gurobi,6 threads n=100 column 6,20.4,20.43165431230477,True
+Supplement Gurobi,6 threads n=100 column 7,20,20.0,True
+Supplement Gurobi,6 threads n=100 column 8,20,20.0,True
+Supplement Gurobi,6 threads n=100 column 9,10,10.0,True
+Supplement Gurobi,6 threads n=120 column 1,8.18,8.180173274495317,True
+Supplement Gurobi,6 threads n=120 column 2,60.1,60.10266745510801,True
+Supplement Gurobi,6 threads n=120 column 3,10,10.0,True
+Supplement Gurobi,6 threads n=120 column 4,4,4.0,True
+Supplement Gurobi,6 threads n=120 column 5,0.00,0.0,True
+Supplement Gurobi,6 threads n=120 column 6,6.9,6.867175736366868,True
+Supplement Gurobi,6 threads n=120 column 7,23,23.0,True
+Supplement Gurobi,6 threads n=120 column 8,23,23.0,True
+Supplement Gurobi,6 threads n=120 column 9,11,11.0,True
+Supplement Gurobi,6 threads n=200 column 1,105.61,105.61453599952128,True
+Supplement Gurobi,6 threads n=200 column 2,94.5,94.53945925703704,True
+Supplement Gurobi,6 threads n=200 column 3,7,7.0,True
+Supplement Gurobi,6 threads n=200 column 4,1,1.0,True
+Supplement Gurobi,6 threads n=200 column 5,0.00,0.0,True
+Supplement Gurobi,6 threads n=200 column 6,7.2,7.218274027173112,True
+Supplement Gurobi,6 threads n=200 column 7,22,22.0,True
+Supplement Gurobi,6 threads n=200 column 8,22,22.0,True
+Supplement Gurobi,6 threads n=200 column 9,10,10.0,True
+Feature importance,edge_all old,27.02,27.022557383205626,True
+Feature importance,edge_all new,28.71,28.712861655291732,True
+Feature importance,cost_savings_joint old,11.74,11.73885629483266,True
+Feature importance,cost_savings_joint new,21.08,21.075474280544416,True
+Feature importance,slack_urgency_joint old,10.54,10.542121253954761,True
+Feature importance,slack_urgency_joint new,11.30,11.299492053215756,True
+Feature importance,outsource_all old,6.18,6.180334980153134,True
+Feature importance,outsource_all new,9.33,9.32695009451423,True

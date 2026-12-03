@@ -1,0 +1,2 @@
+# Preserve the frozen source bytes and their SHA-256 fingerprints on every OS.
+* -text

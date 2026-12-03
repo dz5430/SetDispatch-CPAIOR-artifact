@@ -1,0 +1,113 @@
+{
+  "version": "v0.1",
+  "archive": "SetDispatch-CPAIOR-v0.1-artifacts.zip",
+  "archive_sha256": "6993a16a0645ef1a452e51f93c59f7d1c386e0e2065a506dc8900be295cb8604",
+  "archive_bytes": 55671251,
+  "files": [
+    {
+      "path": "data/evaluation.json.gz",
+      "bytes": 11114132,
+      "sha256": "6a3c1641136eaa1ae639bf5c8e5f0944d6f3a5990a08e32fb94961391ad8edb7"
+    },
+    {
+      "path": "models/new_baseline.pth",
+      "bytes": 3979532,
+      "sha256": "a81c577ab7a3699dcd8582593da64ebf756d30557644be6371f4be6958b525c7"
+    },
+    {
+      "path": "models/new_dagger.pth",
+      "bytes": 3979666,
+      "sha256": "3d23c1dfffdf421fc26d115bfca79f11878adcea619b5c65e65a71ca64dd305c"
+    },
+    {
+      "path": "models/new_matched.pth",
+      "bytes": 3980738,
+      "sha256": "83f42e7d399a3c612045e423ac9209548aab4d3f20babd8937a4d3e0fef80596"
+    },
+    {
+      "path": "models/old_baseline.pth",
+      "bytes": 3970856,
+      "sha256": "bc819540142bb2bf51bfece8df4d5fb510084af5190f07741cb2faec99941cf7"
+    },
+    {
+      "path": "models/old_dagger.pth",
+      "bytes": 3977728,
+      "sha256": "d2de6a559fdf6d3891bedff0dd855d438e6907d253050857640c63a64db23d93"
+    },
+    {
+      "path": "models/old_matched.pth",
+      "bytes": 3979202,
+      "sha256": "e4b743f6a6e2405c02cc9241ba41ed9433ec4e16ebab440482545f1d4d98ff4f"
+    },
+    {
+      "path": "results/matched_per_instance.csv",
+      "bytes": 5673059,
+      "sha256": "724e28083dff177d88c68ac8f85ec29536faf157453a7c0f3ca6c08c6b0c0471"
+    },
+    {
+      "path": "results/paper/decomposition/method_cost_components.csv.gz",
+      "bytes": 1823847,
+      "sha256": "e61533112e46c8fd2eab479bf9175de69b920780767fda5b7186fd6be2d68811"
+    },
+    {
+      "path": "results/paper/decomposition/paired_cost_decomposition.csv.gz",
+      "bytes": 7768602,
+      "sha256": "712113f32b4e5a5c9c7c310bdc5c4f8f7381252fe586ca89c492570d3144f226"
+    },
+    {
+      "path": "results/paper/measurements/additional_heuristics/results_paper_test_set.jsonl.gz",
+      "bytes": 4157810,
+      "sha256": "7d40864086d1c06b19106349f8ca430ee1c0185940320a78162c406919f40501"
+    },
+    {
+      "path": "results/paper/measurements/feature_importance_100/per_rollout.csv.gz",
+      "bytes": 497634,
+      "sha256": "97a2ec917f222292cb6e3997e7a57e561c3448c765c8d72517529302d8c24d23"
+    },
+    {
+      "path": "results/paper/measurements/isolated_timing/per_trial.csv",
+      "bytes": 403068,
+      "sha256": "8b4216b33480e4b32ea2a813dab77dfdd740b1f1af7de2997d0d2267aa968e36"
+    },
+    {
+      "path": "results/paper/measurements/machine_rate_evaluation/per_instance.csv.gz",
+      "bytes": 1722077,
+      "sha256": "3e26157c9ba2602a377dc909f193f17f44918499e6fdb5a5ddfd12363147200a"
+    },
+    {
+      "path": "results/paper/measurements/revised_dagger_evaluation/per_instance.csv.gz",
+      "bytes": 359492,
+      "sha256": "b5db32298b2c72116a4cb4249ec632b5913e19c28314e4685a0e674fe450e495"
+    },
+    {
+      "path": "results/paper/measurements/savings_comparison/per_instance.csv.gz",
+      "bytes": 751939,
+      "sha256": "a9975787c1a02f861d9aa16138ae2ead2d4ae6aa2480429c87d0773d503a353f"
+    },
+    {
+      "path": "results/paper/measurements/short_limit_solvers/gurobi_time_to_proof_panel.csv",
+      "bytes": 15127,
+      "sha256": "dd2eea3c68a15118867b2659c0c7786de27d610563df9e959b67f35aa8ec8b0d"
+    },
+    {
+      "path": "results/paper/measurements/short_limit_solvers/panel_per_instance.csv",
+      "bytes": 57725,
+      "sha256": "710abcb12914a6cc3c0b395f13d8ce8bfee82a939364ca7fe268545c374d7824"
+    },
+    {
+      "path": "results/paper/measurements/timing_300/gurobi_time_to_proof_n300.csv",
+      "bytes": 3270,
+      "sha256": "4134947019acf37be6f97b6ae02ad71edcc035d7aebdc744f5ca5a7ef5a5a4f8"
+    },
+    {
+      "path": "results/paper/measurements/training_seed_evaluation/per_instance.csv.gz",
+      "bytes": 1998296,
+      "sha256": "369aaf4cfbaac4730cdac921bf9a5fbbd668f008fe5387fee4efa4dbf59ffafc"
+    },
+    {
+      "path": "results/per_instance.csv",
+      "bytes": 15795701,
+      "sha256": "d872da864fdbf44188de8707b18ff5093e60760a9b0a38462a473f5f81d4840d"
+    }
+  ]
+}

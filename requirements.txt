@@ -1,0 +1,8 @@
+# Release validation used Python 3.12.3, NumPy 1.26.4, pandas 2.2.2,
+# PyTorch 2.14.0+cu126. Historical training has separate provenance.
+numpy==1.26.4
+pandas==2.2.2
+torch>=2.2
+pytest>=7.4
+ortools>=9.9
+pyomo>=6.7

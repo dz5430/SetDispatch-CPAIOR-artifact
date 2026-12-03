@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+reproduced/
+rerun*/
+*.zip
+*.pth
+data/evaluation.json.gz
+results/per_instance.csv
+results/matched_per_instance.csv
+results/paper/measurements/
+.env
+*.lic

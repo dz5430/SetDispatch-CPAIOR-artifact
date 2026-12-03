@@ -1,0 +1,127 @@
+[
+  {
+    "path": "decomposition/decomposition_by_deadline.csv",
+    "sha256": "ded9d9c20060f3fd775fc71a97873d35fb82b99e152d759f3a156b10e2dc0eee",
+    "original_file_sha256": "ded9d9c20060f3fd775fc71a97873d35fb82b99e152d759f3a156b10e2dc0eee"
+  },
+  {
+    "path": "decomposition/decomposition_by_machine_count.csv",
+    "sha256": "d356146a56c175d9a7f8695d8ead8bf70619de451229ffd482e6f965367e0a61",
+    "original_file_sha256": "d356146a56c175d9a7f8695d8ead8bf70619de451229ffd482e6f965367e0a61"
+  },
+  {
+    "path": "decomposition/decomposition_by_outsourcing_count_change.csv",
+    "sha256": "bcd998ff5a4f9f960b91f256dec3536360f5e96424148e5f2300ea38f6b35089",
+    "original_file_sha256": "bcd998ff5a4f9f960b91f256dec3536360f5e96424148e5f2300ea38f6b35089"
+  },
+  {
+    "path": "decomposition/decomposition_by_release.csv",
+    "sha256": "8835cfe999e29820ab3f8309540728117686b0c536598eaac7a76d4278232a2f",
+    "original_file_sha256": "8835cfe999e29820ab3f8309540728117686b0c536598eaac7a76d4278232a2f"
+  },
+  {
+    "path": "decomposition/decomposition_by_size.csv",
+    "sha256": "1c409bfe5ff2f56b8be810d3494f1221e30daeeacf554b8874094e5f47d29ccc",
+    "original_file_sha256": "1c409bfe5ff2f56b8be810d3494f1221e30daeeacf554b8874094e5f47d29ccc"
+  },
+  {
+    "path": "decomposition/decomposition_overall.csv",
+    "sha256": "61f80418bb3dfd5bc4c9dae855fe82f2574e171ac609cb34a3b09c65739410ab",
+    "original_file_sha256": "61f80418bb3dfd5bc4c9dae855fe82f2574e171ac609cb34a3b09c65739410ab"
+  },
+  {
+    "path": "decomposition/decomposition_proven_only.csv",
+    "sha256": "be364831faec896eebc71d71d70922c196e91ab3abbf3d19c9236f79e2c11c8b",
+    "original_file_sha256": "be364831faec896eebc71d71d70922c196e91ab3abbf3d19c9236f79e2c11c8b"
+  },
+  {
+    "path": "decomposition/family_bootstrap_intervals.csv",
+    "sha256": "10ee50b753c9e985a20936b88aaff1504c82e9146841eef59fe82e99b6252640",
+    "original_file_sha256": "10ee50b753c9e985a20936b88aaff1504c82e9146841eef59fe82e99b6252640"
+  },
+  {
+    "path": "decomposition/illustrative_instances.csv",
+    "sha256": "f522a8712b46f3b59664d4c99b5680e4fc6f17a87d3381f0a3f23dd8e43443fa",
+    "original_file_sha256": "f522a8712b46f3b59664d4c99b5680e4fc6f17a87d3381f0a3f23dd8e43443fa"
+  },
+  {
+    "path": "decomposition/method_components_by_size.csv",
+    "sha256": "b1c40795be22c369c2ce8bb961d4ec339238757b653a8a86e574162f95ae5c56",
+    "original_file_sha256": "b1c40795be22c369c2ce8bb961d4ec339238757b653a8a86e574162f95ae5c56"
+  },
+  {
+    "path": "decomposition/method_cost_components.csv.gz",
+    "sha256": "e61533112e46c8fd2eab479bf9175de69b920780767fda5b7186fd6be2d68811",
+    "original_file_sha256": "828c9dda1fbc147d4e00cdcbb0b1921254cc073daf8f55d861bbc3aa2f7cfb47"
+  },
+  {
+    "path": "decomposition/paired_cost_decomposition.csv.gz",
+    "sha256": "712113f32b4e5a5c9c7c310bdc5c4f8f7381252fe586ca89c492570d3144f226",
+    "original_file_sha256": "a18c26ca8e8d8bfc8680d4575cf9034b4bba3c619e2637c949ed79824f064e9d"
+  },
+  {
+    "path": "manuscript_cells.csv",
+    "sha256": "63c5f640748dedd3d6158221387e4700a5bf4a2b8bba11bf85c6300cfe37f60f",
+    "original_file_sha256": "63c5f640748dedd3d6158221387e4700a5bf4a2b8bba11bf85c6300cfe37f60f"
+  },
+  {
+    "path": "timing/server_per_instance.csv",
+    "sha256": "365cfda3a6e8c3b0499b9d6d6951a263b5ff1d849be8d41542b849cfab84cb40",
+    "original_file_sha256": "365cfda3a6e8c3b0499b9d6d6951a263b5ff1d849be8d41542b849cfab84cb40"
+  },
+  {
+    "path": "solvers/gurobi_per_instance.csv",
+    "sha256": "1256bda2b7b948ddc030733eb55934c5cea49354f604fad1be532ea376b5cf04",
+    "original_file_sha256": "1256bda2b7b948ddc030733eb55934c5cea49354f604fad1be532ea376b5cf04"
+  },
+  {
+    "path": "measurements/short_limit_solvers/gurobi_time_to_proof_panel.csv",
+    "sha256": "dd2eea3c68a15118867b2659c0c7786de27d610563df9e959b67f35aa8ec8b0d",
+    "original_file_sha256": "dd2eea3c68a15118867b2659c0c7786de27d610563df9e959b67f35aa8ec8b0d"
+  },
+  {
+    "path": "measurements/timing_300/gurobi_time_to_proof_n300.csv",
+    "sha256": "4134947019acf37be6f97b6ae02ad71edcc035d7aebdc744f5ca5a7ef5a5a4f8",
+    "original_file_sha256": "4134947019acf37be6f97b6ae02ad71edcc035d7aebdc744f5ca5a7ef5a5a4f8"
+  },
+  {
+    "path": "measurements/isolated_timing/per_trial.csv",
+    "sha256": "8b4216b33480e4b32ea2a813dab77dfdd740b1f1af7de2997d0d2267aa968e36",
+    "original_file_sha256": "8b4216b33480e4b32ea2a813dab77dfdd740b1f1af7de2997d0d2267aa968e36"
+  },
+  {
+    "path": "measurements/short_limit_solvers/panel_per_instance.csv",
+    "sha256": "710abcb12914a6cc3c0b395f13d8ce8bfee82a939364ca7fe268545c374d7824",
+    "original_file_sha256": "710abcb12914a6cc3c0b395f13d8ce8bfee82a939364ca7fe268545c374d7824"
+  },
+  {
+    "path": "measurements/feature_importance_100/per_rollout.csv.gz",
+    "sha256": "97a2ec917f222292cb6e3997e7a57e561c3448c765c8d72517529302d8c24d23",
+    "original_file_sha256": "1fe75e2fd665f38016ddc54248dce24cf55072029668359388a4a406c3e30e56"
+  },
+  {
+    "path": "measurements/savings_comparison/per_instance.csv.gz",
+    "sha256": "a9975787c1a02f861d9aa16138ae2ead2d4ae6aa2480429c87d0773d503a353f",
+    "original_file_sha256": "4363e9439fe30ee91a1cda56b250ba47c70a254f11a23ebad0f07ff1a5295dbf"
+  },
+  {
+    "path": "measurements/additional_heuristics/results_paper_test_set.jsonl.gz",
+    "sha256": "7d40864086d1c06b19106349f8ca430ee1c0185940320a78162c406919f40501",
+    "original_file_sha256": "7d40864086d1c06b19106349f8ca430ee1c0185940320a78162c406919f40501"
+  },
+  {
+    "path": "measurements/training_seed_evaluation/per_instance.csv.gz",
+    "sha256": "369aaf4cfbaac4730cdac921bf9a5fbbd668f008fe5387fee4efa4dbf59ffafc",
+    "original_file_sha256": "235106826acb9f1d85ffa09dff59bdbd7b965fe414695cf04c80662675e0960f"
+  },
+  {
+    "path": "measurements/machine_rate_evaluation/per_instance.csv.gz",
+    "sha256": "3e26157c9ba2602a377dc909f193f17f44918499e6fdb5a5ddfd12363147200a",
+    "original_file_sha256": "2b394fc2ee5339aba6d2f94fd845289a4d0d7650b2cb842c92426f9765c8d5da"
+  },
+  {
+    "path": "measurements/revised_dagger_evaluation/per_instance.csv.gz",
+    "sha256": "b5db32298b2c72116a4cb4249ec632b5913e19c28314e4685a0e674fe450e495",
+    "original_file_sha256": "1439bde97dc47db85c556206453553a320d5ddc77e44a410d39ef55af6b82062"
+  }
+]
