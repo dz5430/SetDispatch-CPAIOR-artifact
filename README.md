@@ -6,7 +6,7 @@ SetDispatchC is an imitation-learning framework for minimizing processing and ou
 
 The paper evaluates three SetDispatchC variants. **Base** learns from optimal reference schedules. **DA** uses dataset aggregation and learns from both reference examples and optimal solutions to residual problems at states reached by Base. Both policies construct feasible schedules without calling a solver. **DA+LI** applies up to two seconds of local improvement to the schedule constructed by DA.
 
-The benchmark contains 6,000 physical instances evaluated under both machine-rate and Sadykov–Wolsey-inspired costs. Jobs have release times, hard deadlines and machine-dependent processing times and assignment costs.
+The benchmark contains 6,000 physical instances evaluated under both machine-rate and Sadykov–Wolsey-inspired costs. Jobs have release times, hard deadlines and machine-dependent processing times and processing costs.
 
 ## Contents
 
@@ -43,7 +43,7 @@ python scripts/check_paper_v3.py
 python scripts/evaluate.py --quick --out rerun-quick
 ```
 
-The first two commands reconstruct 60 quality groups and 40 control groups and check the paper’s 90 quality and 24 decomposition cells. The quick replay evaluates six methods on 20 cases covering all five job sizes, both cost structures, two through five machines, all three deadline bands and both release modes. The [recorded panel results](docs/quick_replay_costs.csv) give the frozen and replayed objective for each method and case.
+The first two commands reconstruct 60 quality groups and 40 control groups and check the paper’s 90 quality and 24 decomposition cells. The quick replay evaluates six methods on 20 cases covering all five job sizes, both cost structures, two through five machines, all three deadline bands and both release patterns. The [recorded panel results](docs/quick_replay_costs.csv) give the frozen and replayed objective for each method and case.
 
 For a full six-method replay on all 12,000 cases, omit `--quick`. Evaluation settings, numerical tolerances, and the scope of training and timing reproduction are described in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 

@@ -19,7 +19,7 @@ def main():
     audit = pd.read_csv(PAPER / "manuscript_cells.csv", dtype={"printed": str})
     costs = pd.read_csv(ROOT / "results/per_instance.csv")
     pivot = costs.pivot(index=["cost_structure", "instance_id", "n", "m"], columns="method", values="cost")
-    methods = ["H", "Baseline", "DAgger", "DAgger+LI", "IG100"]
+    methods = ["H", "IG100", "Baseline", "DAgger", "DAgger+LI"]  # column order of Table 2
     gaps = 100 * (pivot[methods].sub(pivot.MIP12h, axis=0).div(pivot.MIP12h, axis=0))
     comparisons = pd.read_csv(PAPER / "decomposition/paired_cost_decomposition.csv.gz")
     if len(comparisons) != 96000 or len(pivot) != 12000:
